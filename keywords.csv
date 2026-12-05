@@ -3,12 +3,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Waldbrand Feuerwehr',de,Mitigation,#9e3215,#802d16,1,0.1522673084573767
 'Waldbrand Häuser',de,Impacts,#a89216,#a89216,1,0.1293031969326456
 'Waldbrand Hektar',de,Hazard,#4287f5,#315fa8,1,0.0836328000924087
-'Waldbrände',de,Hazard,#4287f5,#3b4a63,3,0.08265945894029314
+'Waldbrände',de,Hazard,#4287f5,#3b4a63,3,0.0826594589402931
 'Waldbrand',de,Hazard,#4287f5,#638ed4,1,0.0648984891379143
 'Waldbrände Klimawandel',de,Causes,#679e2c,#477515,2,0.0598178331388667
-'Waldbrand Wind',de,Causes,#679e2c,#679e2c,1,0.059504006208872
 'Waldbrand Tote',de,Impacts,#a89216,#87830f,1,0.0518082276991301
 'Waldbrand Gebäude',de,Impacts,#a89216,#a89216,1,0.0512233987471092
+'Waldbrand Wind',de,Causes,#679e2c,#679e2c,1,0.0508784352775412
 'Waldbrand Hitze',de,Causes,#679e2c,#7db344,1,0.0504258362920149
 'Waldbrand Unterstützung',de,Mitigation,#9e3215,#b55035,1,0.0504188793628532
 'Waldbrand Evakuierung',de,Mitigation,#9e3215,#9e3215,1,0.0444373643869462
