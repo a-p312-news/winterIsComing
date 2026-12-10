@@ -1,6 +1,6 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Waldbrand Rauch',de,Impacts,#a89216,#bfba22,2,0.2026261396214282
-'Waldbrand Feuerwehr',de,Mitigation,#9e3215,#802d16,1,0.1522673084573767
+'Waldbrand Feuerwehr',de,Mitigation,#9e3215,#802d16,1,0.1304773171887702
 'Waldbrand Häuser',de,Impacts,#a89216,#a89216,1,0.1103577623927487
 'Waldbrände',de,Hazard,#4287f5,#3b4a63,3,0.0737119050992491
 'Waldbrand Hektar',de,Hazard,#4287f5,#315fa8,1,0.0719879700785474
@@ -11,7 +11,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Waldbrand Hitze',de,Causes,#679e2c,#7db344,1,0.0504258362920149
 'Waldbrand Unterstützung',de,Mitigation,#9e3215,#b55035,1,0.0504188793628532
 'Waldbrand Evakuierung',de,Mitigation,#9e3215,#9e3215,1,0.0444373643869462
-'Waldbrand Gebäude',de,Impacts,#a89216,#a89216,1,0.04413994893504282
+'Waldbrand Gebäude',de,Impacts,#a89216,#a89216,1,0.0441399489350428
 'Waldbrand Quadratkilometer',de,Hazard,#4287f5,#022f78,1,0.0437140035897258
 'Waldbrand Schaden',de,Impacts,#a89216,#c4b03b,1,0.035092760846165
 'Waldbrand trocken',de,Causes,#679e2c,#61b00c,1,0.0338812097668759
