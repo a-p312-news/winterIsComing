@@ -9,10 +9,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Waldbrand Tote',de,Impacts,#a89216,#87830f,1,0.0518082276991301
 'Waldbrand Wind',de,Causes,#679e2c,#679e2c,1,0.0508784352775412
 'Waldbrand Hitze',de,Causes,#679e2c,#7db344,1,0.0504258362920149
-'Waldbrand Unterstützung',de,Mitigation,#9e3215,#b55035,1,0.0504188793628532
 'Waldbrand Evakuierung',de,Mitigation,#9e3215,#9e3215,1,0.0444373643869462
 'Waldbrand Gebäude',de,Impacts,#a89216,#a89216,1,0.0441399489350428
 'Waldbrand Quadratkilometer',de,Hazard,#4287f5,#022f78,1,0.0437140035897258
+'Waldbrand Unterstützung',de,Mitigation,#9e3215,#b55035,1,0.04330609245842522
 'Waldbrand Schaden',de,Impacts,#a89216,#c4b03b,1,0.035092760846165
 'Waldbrand trocken',de,Causes,#679e2c,#61b00c,1,0.0338812097668759
 'Waldbrand Wetter',de,Causes,#679e2c,#61d01c,1,0.0316166424175008
