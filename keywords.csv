@@ -12,12 +12,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Waldbrand Evakuierung',de,Mitigation,#9e3215,#9e3215,1,0.0444373643869462
 'Waldbrand Gebäude',de,Impacts,#a89216,#a89216,1,0.0441399489350428
 'Waldbrand Quadratkilometer',de,Hazard,#4287f5,#022f78,1,0.0437140035897258
-'Waldbrand Unterstützung',de,Mitigation,#9e3215,#b55035,1,0.04330609245842522
+'Waldbrand Unterstützung',de,Mitigation,#9e3215,#b55035,1,0.0433060924584252
 'Waldbrand Schaden',de,Impacts,#a89216,#c4b03b,1,0.035092760846165
 'Waldbrand trocken',de,Causes,#679e2c,#61b00c,1,0.0338812097668759
 'Waldbrand Wetter',de,Causes,#679e2c,#61d01c,1,0.0316166424175008
 'Waldbrand Todesopfer',de,Impacts,#a89216,#87830f,1,0.0227749350745117
-'Waldbrand Gesundheit',de,Impacts,#a89216,#bfba22,1,0.008292267271444
+'Waldbrand Gesundheit',de,Impacts,#a89216,#bfba22,1,0.0070484271807273995
 'Waldbrand Nationalgarde',de,Mitigation,#9e3215,#d64118,1,0.0023171361767806
 'Waldbrand heiss',de,Causes,#679e2c,#7db344,1,0.0014211064181943
 'Waldbrand Versicherung',de,Mitigation,#9e3215,#802d16,1,0.0012494543612925
