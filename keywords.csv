@@ -1,8 +1,8 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Waldbrand Rauch',de,Impacts,#a89216,#bfba22,2,0.1466749136264818
+'Waldbrand Rauch',de,Impacts,#a89216,#bfba22,1,0.12467369158250953
 'Waldbrand Feuerwehr',de,Mitigation,#9e3215,#802d16,1,0.0822948489435534
 'Waldbrand',de,Hazard,#4287f5,#638ed4,1,0.0571139107672271
-'Waldbrände Klimawandel',de,Causes,#679e2c,#477515,2,0.054981278942831106
+'Waldbrände Klimawandel',de,Causes,#679e2c,#477515,2,0.0549812789428311
 'Waldbrand Hitze',de,Causes,#679e2c,#7db344,1,0.0504258362920149
 'Waldbrand Häuser',de,Impacts,#a89216,#a89216,1,0.0499290110832126
 'Waldbrände',de,Hazard,#4287f5,#3b4a63,1,0.047311969849243
